@@ -20,7 +20,7 @@ Meu objetivo é aprender na prática, desenvolver projetos, construir laboratór
 
 ## 📫 Contato
 
-💼 LinkedIn: 
+💼 LinkedIn: https://www.linkedin.com/in/izabel-gomes-87b941270/
 
 ---
 ⭐ Obrigada por visitar meu perfil!
